@@ -1,0 +1,17 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\Users\\tatya\\Downloads\\javafx-sdk-26.0.1\\lib\\javafx.base.jar",
+        "c:\\Users\\tatya\\Downloads\\javafx-sdk-26.0.1\\lib\\javafx.controls.jar",
+        "c:\\Users\\tatya\\Downloads\\javafx-sdk-26.0.1\\lib\\javafx.fxml.jar",
+        "c:\\Users\\tatya\\Downloads\\javafx-sdk-26.0.1\\lib\\javafx.graphics.jar",
+        "c:\\Users\\tatya\\Downloads\\javafx-sdk-26.0.1\\lib\\javafx.media.jar",
+        "c:\\Users\\tatya\\Downloads\\javafx-sdk-26.0.1\\lib\\javafx.swing.jar",
+        "c:\\Users\\tatya\\Downloads\\javafx-sdk-26.0.1\\lib\\javafx.web.jar",
+        "c:\\Users\\tatya\\Downloads\\javafx-sdk-26.0.1\\lib\\javafx-swt.jar",
+        "c:\\Users\\tatya\\Downloads\\javafx-sdk-26.0.1\\lib\\jdk.jsobject.jar",
+        "c:\\Users\\tatya\\Downloads\\javafx-sdk-26.0.1\\lib\\jfx.incubator.input.jar",
+        "c:\\Users\\tatya\\Downloads\\javafx-sdk-26.0.1\\lib\\jfx.incubator.richtext.jar",
+        "c:\\Users\\tatya\\Downloads\\mysql-connector-j-9.7.0\\mysql-connector-j-9.7.0.jar"
+    ]
+}
